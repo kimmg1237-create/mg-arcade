@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kimmg1237-create.github.io/mg-arcade/sitemap.xml
