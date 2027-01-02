@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' blob:; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#051423">
+<meta name="description" content="소금꽃의 사냥터. 백염호에서 펼쳐지는 90초의 1인칭 결투를 PC 브라우저에서 바로 플레이하세요.">
+<meta property="og:title" content="SALTBLOOM · MG ARCADE">
+<meta property="og:image" content="https://www.mgarcade.com/media/saltbloom.webp">
+<link rel="canonical" href="https://www.mgarcade.com/play/saltbloom/">
+<link rel="icon" href="icon.png">
+<title>SALTBLOOM · MG ARCADE</title>
+<link rel="stylesheet" href="launch-4d46d1e37a9a.css">
+<script src="godot-445b9d49314b.js" defer></script>
+<script src="launch-b4c8ea6c7a15.js" defer></script>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="SALTBLOOM"></canvas>
+<main id="cover">
+  <div class="top"><a href="../../games/saltbloom/" id="back">←　MG ARCADE</a><span>01　/　WHITE BASIN</span></div>
+  <section>
+    <div class="kicker"><b></b> S A L T B L O O M</div>
+    <h1 id="heading">백염호</h1>
+    <div class="meter"><span id="phase" role="status">전장을 불러오는 중</span><strong id="number">0%</strong></div>
+    <progress id="bar" max="100" value="0"></progress>
+    <p id="tip">거수의 뿔이 빛날 때 두 발을 맞히면 결정벽이 솟아납니다.</p>
+    <button id="retry" hidden>다시 시도</button>
+    <noscript>JavaScript를 켜야 플레이할 수 있습니다.</noscript>
+  </section>
+  <footer><span id="gear">PC　 /　 키보드 + 마우스</span><a href="credits.txt" target="_blank" rel="noopener noreferrer">Credits ↗</a></footer>
+</main>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>
+
